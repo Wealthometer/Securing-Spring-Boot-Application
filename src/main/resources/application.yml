@@ -1,0 +1,26 @@
+spring:
+  application:
+    name: securityapp
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/securityapp
+    username: postgres
+    password: w3e4r5t6y7
+    initialize: false
+    driver-class-name: org.postgresql.Driver
+
+#  security:
+#    user:
+#      name: user
+#      password: Wealth
+
+
+  jpa:
+    generate-ddl: true
+    hibernate:
+      ddl-auto: update
+    database: default
+    show-sql: true
+
+server:
+  port: 7075
